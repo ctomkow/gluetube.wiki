@@ -36,6 +36,7 @@
 ### 0.4.0 roadmap
  - [ ] dynamic webhook url that pipeline can access/monitor (long-lived LISTENER pipelines)
  - [ ] gracefully handle SIG[TERM|KILL] and ensure it waits for any running pipelines to stop or manually stop them
+ - [ ] end-to-end automated tests (start daemon, run pipeline, stop daemon)
  - [ ] .rpm
  - [ ] .deb
 
