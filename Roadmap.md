@@ -30,6 +30,7 @@
  - [ ] git pull repo of pipelines into pipeline_dir
  - [ ] pipeline accessible database to store system object relationships related to pipeline
  - [ ] cgroup restrictions for pipelines
+ - [ ] integration tests (daemon/rpc testing)
  
 ### 0.4.0 roadmap
  - [ ] dynamic webhook url that pipeline can access/monitor (long-lived LISTENER pipelines)
