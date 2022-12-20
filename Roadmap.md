@@ -1,0 +1,44 @@
+### 0.1.0 roadmap
+ - [x] run pipeline in isolated env
+ - [x] auto-discover pipelines
+ - [x] tracking status and stages of pipeline
+ - [x] shared variables across pipelines
+ - [x] pipeline scheduler
+ - [x] cron scheduling
+ - [x] at scheduling (run once at date time)
+ - [x] gluetube daemon
+ - [x] sqlite database schema
+ - [x] dockerfile
+ - [ ] hello world tutorial
+ - [x] encrypted values in store.db
+ - [x] 50%+ test coverage
+ - [x] cli v1 (daemon control, modify scheduling, view pipelines)
+ - [x] pip install (directory mgmt, upgrades, etc)
+ - [x] github actions
+ - [x] proxy support to ensure pip can pull pipeline dependencies
+ 
+### 0.2.0 roadmap
+ - [ ] remote shell connector (for executing cli apps on systems. e.g. ansible, rancid, etc)
+ - [ ] re-run pipeline if crashed. specify max retries
+ - [ ] git pull repo of pipelines into pipeline_dir
+ - [ ] option to define (name, schedule) in pipeline (incl. run pipeline on change to get new potential name, schedule etc.)
+ - [ ] a 'gluetube pipeline --clean' and 'gluetube pipeline --cleanall' to remove .venv's that are made
+ - [ ] pipeline accessible database to store system object relationships related to pipeline
+ - [ ] ability to view pipeline runs via cli
+ - [ ] cgroup restrictions for pipelines
+
+### 0.3.0 roadmap
+ - [ ] frontend web ui
+ - [ ] REST api endpoint to trigger running pipeline, including passing optional parameters as json payload that is accessable by pipeline (PUSH)
+ - [ ] pipeline developement mode (ability to see the stdout of the pipeline to track it's run)
+ - [ ] ability to 'attach' to running pipeline and see stdout (e.g. gluetube logs -f pipeline_name)
+ 
+### 0.4.0 roadmap
+ - [ ] dynamic webhook url that pipeline can access/monitor (long-lived LISTENER pipelines)
+ - [ ] gracefully handle SIG[TERM|KILL] and ensure it waits for any running pipelines to stop or manually stop them
+ - [ ] .rpm
+ - [ ] .deb
+
+ ### 0.5.0 roadmap
+ - [ ] cli v2
+ - [ ] ability to run pipelines serially that are linked together (e.g. pipeline reuse)
