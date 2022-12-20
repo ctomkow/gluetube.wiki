@@ -18,30 +18,29 @@
  - [x] proxy support to ensure pip can pull pipeline dependencies
  
 ### 0.2.0 roadmap
+ - [ ] pipeline development mode (ability to 'attach' to the stdout of the pipeline to track it's run)
+ - [ ] ability to view pipeline runs via cli
+ - [ ] email and slack alerting for pipeline status
+
+### 0.3.0 roadmap
+ - [ ] option to define (name, schedule) in pipeline (incl. run pipeline on change to get new potential name, schedule etc.)
+ - [ ] a 'gluetube pipeline --clean' and 'gluetube pipeline --cleanall' to remove .venv's that are made
  - [ ] remote shell connector (for executing cli apps on systems. e.g. ansible, rancid, etc)
  - [ ] re-run pipeline if crashed. specify max retries
  - [ ] git pull repo of pipelines into pipeline_dir
- - [ ] option to define (name, schedule) in pipeline (incl. run pipeline on change to get new potential name, schedule etc.)
- - [ ] a 'gluetube pipeline --clean' and 'gluetube pipeline --cleanall' to remove .venv's that are made
  - [ ] pipeline accessible database to store system object relationships related to pipeline
- - [ ] ability to view pipeline runs via cli
  - [ ] cgroup restrictions for pipelines
-
-### 0.3.0 roadmap
- - [ ] frontend web ui
- - [ ] REST api endpoint to trigger running pipeline, including passing optional parameters as json payload that is accessible by pipeline (PUSH)
- - [ ] pipeline developement mode (ability to see the stdout of the pipeline to track it's run)
- - [ ] ability to 'attach' to running pipeline and see stdout (e.g. gluetube logs -f pipeline_name)
  
 ### 0.4.0 roadmap
  - [ ] dynamic webhook url that pipeline can access/monitor (long-lived LISTENER pipelines)
  - [ ] gracefully handle SIG[TERM|KILL] and ensure it waits for any running pipelines to stop or manually stop them
  - [ ] end-to-end automated tests (start daemon, run pipeline, stop daemon)
+ - [ ] frontend web ui
+ - [ ] REST api endpoint to trigger running pipeline, including passing optional parameters as json payload that is accessible by pipeline (PUSH)
  - [ ] .rpm
  - [ ] .deb
 
  ### 0.5.0 roadmap
  - [ ] cli v2
  - [ ] ability to run pipelines serially that are linked together (e.g. pipeline reuse)
- - [ ] email and slack alerting for pipeline status
  - [ ] webhook that can be triggered after pipeline is completed
