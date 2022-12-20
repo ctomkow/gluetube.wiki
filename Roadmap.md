@@ -29,7 +29,7 @@
 
 ### 0.3.0 roadmap
  - [ ] frontend web ui
- - [ ] REST api endpoint to trigger running pipeline, including passing optional parameters as json payload that is accessable by pipeline (PUSH)
+ - [ ] REST api endpoint to trigger running pipeline, including passing optional parameters as json payload that is accessible by pipeline (PUSH)
  - [ ] pipeline developement mode (ability to see the stdout of the pipeline to track it's run)
  - [ ] ability to 'attach' to running pipeline and see stdout (e.g. gluetube logs -f pipeline_name)
  
@@ -43,3 +43,5 @@
  ### 0.5.0 roadmap
  - [ ] cli v2
  - [ ] ability to run pipelines serially that are linked together (e.g. pipeline reuse)
+ - [ ] email and slack alerting for pipeline status
+ - [ ] webhook that can be triggered after pipeline is completed
