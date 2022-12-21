@@ -19,5 +19,16 @@ If a pipeline is in the database, then it should be scheduled. It can be paused 
 Remember, don't touch the db directly. All write should be through an RPC call, otherwise there will be db/scheduler mis-matches which whould require a daemon reload to resolve.
 
 ## bugs
+* run `gt schedule 1 --now` twice in a row with gluetube-pipelines repo inside codespaces.
 
-* ERROR: RPC call failed. catching classes that do not inherit from BaseException is not allowed
+```Traceback (most recent call last):
+  File "/home/gluetube/.local/lib/python3.10/site-packages/gluetube/gluetubed.py", line 444, in _schedule_add_job
+    runner = Runner(pipeline[0], pipeline[1], pipeline[2], pipeline[3], schedule_id, gt_cfg)
+AttributeError: 'NoneType' object has no attribute 'pipeline_dir'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/gluetube/.local/lib/python3.10/site-packages/gluetube/gluetubed.py", line 154, in _main
+    getattr(self, func)(*args, **kwargs)
+TypeError: catching classes that do not inherit from BaseException is not allowed```
