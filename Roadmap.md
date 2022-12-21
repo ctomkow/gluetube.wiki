@@ -16,7 +16,7 @@
  - [x] pip install (directory mgmt, upgrades, etc)
  - [x] github actions
  - [x] proxy support to ensure pip can pull pipeline dependencies
- - [ ] first-time deployment requires regenerating db token
+ - [ ] ability to re-key store.db (needed for first-time container deployment)
  
 ### 0.2.0 roadmap
  - [ ] pipeline development mode (ability to 'attach' to the stdout of the pipeline to track it's run)
