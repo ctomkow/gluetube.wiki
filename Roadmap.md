@@ -16,12 +16,14 @@
  - [x] pip install (directory mgmt, upgrades, etc)
  - [x] github actions
  - [x] proxy support to ensure pip can pull pipeline dependencies
+ - [ ] first-time deployment requires regenerating db token
  
 ### 0.2.0 roadmap
  - [ ] pipeline development mode (ability to 'attach' to the stdout of the pipeline to track it's run)
  - [ ] ability to view pipeline runs via cli
  - [ ] email and slack alerting for pipeline status
  - [ ] allow pipelines to exist in the root directory (not requiring a sub-dir)
+ - [ ] timezone fixes (dockerfile timezone, cli display local timezone)
 
 ### 0.3.0 roadmap
  - [ ] option to define (name, schedule) in pipeline (incl. run pipeline on change to get new potential name, schedule etc.)
