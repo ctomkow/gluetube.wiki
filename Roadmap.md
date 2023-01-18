@@ -46,6 +46,7 @@
 
  ### 0.5.0 roadmap
  - [ ] cli v2
+ - [ ] pipeline weathermap in web ui to visualize system integrations
  - [ ] ability to run pipelines serially that are linked together (e.g. pipeline reuse)
  - [ ] webhook that can be triggered after pipeline is completed
  - [ ] user defined tags for pipelines & schedules (so they are easily searched/sorted in the UI)
