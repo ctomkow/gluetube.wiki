@@ -18,7 +18,7 @@ If a pipeline is in the database, then it should be scheduled. It can be paused 
 
 Remember, don't touch the db directly. All write should be through an RPC call, otherwise there will be db/scheduler mis-matches which whould require a daemon reload to resolve.
 
-The secrets are stored as url-safe base64 encoding as text. The salt is stored as text as well.
+The secrets are stored as url-safe base64 encoding as text. The salt is stored as url-safe base64 encoding text as well.
 
 ## known bugs
 ...
