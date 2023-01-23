@@ -9,14 +9,14 @@
  - [x] gluetube daemon
  - [x] sqlite database schema
  - [x] dockerfile
- - [ ] hello world tutorial
+ - [x] basic documentation
  - [x] encrypted values in store.db
  - [x] 50%+ test coverage
  - [x] cli v1 (daemon control, modify scheduling, view pipelines)
  - [x] pip install (directory mgmt, upgrades, etc)
  - [x] github actions
  - [x] proxy support to ensure pip can pull pipeline dependencies
- - [ ] ability to re-key store.db (needed for first-time container deployment)
+ - [x] ability to re-key store.db (needed for first-time container deployment)
  
 ### 0.2.0 roadmap
  - [ ] pipeline development mode (ability to 'attach' to the stdout of the pipeline to track it's run)
@@ -24,6 +24,7 @@
  - [ ] email and slack alerting for pipeline status
  - [ ] allow pipelines to exist in the root directory (not requiring a sub-dir)
  - [ ] timezone fixes (dockerfile timezone, cli display local timezone)
+ - [ ] hello world tutorial
 
 ### 0.3.0 roadmap
  - [ ] option to define (name, schedule) in pipeline (incl. run pipeline on change to get new potential name, schedule etc.)
