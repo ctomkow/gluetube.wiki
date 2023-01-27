@@ -20,5 +20,7 @@ Remember, don't touch the db directly. All write should be through an RPC call, 
 
 The encrypted secrets are stored as url-safe base64 encoding as text. The salt is stored as url-safe base64 encoding text as well.
 
+For the eventual frontend ui, it should be dynamic like a SPA to allow for the front-end attaching to a pipeline process and outputting the stdout to the user.
+
 ## known bugs
 ...
