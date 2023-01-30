@@ -51,3 +51,4 @@
  - [ ] ability to run pipelines serially that are linked together (e.g. pipeline reuse)
  - [ ] webhook that can be triggered after pipeline is completed
  - [ ] user defined tags for pipelines & schedules (so they are easily searched/sorted in the UI)
+ - [ ] env var injection into forked process as alternative to jinja replacement to allow for golang binary as a pipeline
