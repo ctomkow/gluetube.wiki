@@ -41,6 +41,7 @@
  - [ ] gracefully handle SIG[TERM|KILL] and ensure it waits for any running pipelines to stop or manually stop them
  - [ ] end-to-end automated tests (start daemon, run pipeline, stop daemon)
  - [ ] frontend web ui
+ - [ ] ability for custom views in web UI to display output from pipelines
  - [ ] REST api endpoint to trigger running pipeline, including passing optional parameters as json payload that is accessible by pipeline (PUSH)
  - [ ] .rpm
  - [ ] .deb
